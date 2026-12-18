@@ -57,17 +57,17 @@ The most important properties are:
 ### Get Certificate
 
 ```typescript
-import { getCertificate } from 'sslko';
+import { getCertificate } from "sslko";
 
-const cert = await getCertificate('example.com');
+const cert = await getCertificate("example.com");
 ```
 
 There is few options you can pass to the `getCertificate` function:
 
 ```typescript
-import { getCertificate } from 'sslko';
+import { getCertificate } from "sslko";
 
-const cert = await getCertificate('example.com', {
+const cert = await getCertificate("example.com", {
 	port: 488, // Default is 443
 	timeout: 10000, // Default is 5000ms => 5 seconds
 });
@@ -89,6 +89,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
---- 
+---
 
-Made with ❤️ by the [Roman Ožana](https://ozana.cz)   
+Made with ❤️ by the [Roman Ožana](https://ozana.cz)
