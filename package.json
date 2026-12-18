@@ -52,7 +52,7 @@
 		"@types/node": "^26.6.12",
 		"np": "^12.1.1",
 		"typedoc": "^0.28.20",
-		"typescript": "^6.0.3"
+		"typescript": "^7.0.2"
 	},
 	"resolutions": {
 		"js-yaml": "^4.1.1",
